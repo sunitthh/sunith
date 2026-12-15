@@ -564,6 +564,7 @@ img {
   width: 100%;
   aspect-ratio: 3 / 3.7;
   object-fit: cover;
+  object-position: center 22%;
   filter: contrast(1.04);
 }
 
