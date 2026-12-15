@@ -264,12 +264,38 @@
       posters: {
         category: 'ADVERTISING POSTERS / KEY VISUALS',
         title: 'WARMTH — Advertising & Campaign Visuals',
-        subtitle: 'Commercial fragrance advertising key visuals pairing dramatic studio lighting with luxury bottle presentation.',
+        subtitle: 'Commercial fragrance advertising key visuals pairing dramatic studio lighting with merchandise, stationery, and storefront branding.',
         badge: 'Featured Advertising Campaign',
         image: 'assets/images/warmth-bottle-blue.jpg',
         brief: 'Create high-impact advertising visuals engineered to capture immediate attention across print placements, retail displays, and digital campaigns.',
         direction: 'High-contrast spotlighting, deep midnight & crimson palettes, and centered bottle hero composition highlighting the WARMTH butterfly mark.',
-        tools: 'Adobe Photoshop, Adobe Illustrator • Key Visual Compositing, Print & Digital Campaign Ratios.'
+        tools: 'Adobe Photoshop, Adobe Illustrator • Key Visual Compositing, Print & Digital Campaign Ratios.',
+        gallery: [
+          {
+            src: 'assets/images/warmth-merch-grid.jpg',
+            label: 'Merch & Packaging',
+            caption: 'Merchandise & Packaging Suite (Cap, Bag, Shirt, Mug & Bottle)',
+            contain: true,
+            bg: '#161513'
+          },
+          {
+            src: 'assets/images/warmth-card.jpg',
+            label: 'Stationery',
+            caption: 'Tartan Green & Cotton-Cream Business Card Mockup'
+          },
+          {
+            src: 'assets/images/warmth-signage.jpg',
+            label: 'Storefront Signage',
+            caption: 'Circular Wooden Boutique Hanging Sign Mockup'
+          },
+          {
+            src: 'assets/images/warmth-branding.jpg',
+            label: 'Campaign Poster',
+            caption: 'Crimson Fragrance Campaign Poster — More Than A Fragrance',
+            contain: true,
+            bg: '#1f0306'
+          }
+        ]
       },
       social: {
         category: 'SOCIAL MEDIA CREATIVES / DIGITAL',
@@ -315,6 +341,51 @@
     document.getElementById('csBrief').textContent = data.brief;
     document.getElementById('csDirection').textContent = data.direction;
     document.getElementById('csTools').textContent = data.tools;
+
+    const csGallerySection = document.getElementById('csGallerySection');
+    const csGalleryGrid = document.getElementById('csGalleryGrid');
+    if (csGallerySection && csGalleryGrid && Array.isArray(data.gallery) && data.gallery.length) {
+      csGalleryGrid.innerHTML = '';
+      data.gallery.forEach((item) => {
+        const col = document.createElement('div');
+        col.className = 'col-md-6';
+
+        const card = document.createElement('div');
+        card.className = 'project-card';
+
+        const thumbWrap = document.createElement('div');
+        thumbWrap.className = 'project-thumb-wrap';
+        thumbWrap.style.aspectRatio = '16 / 11';
+        if (item.bg) {
+          thumbWrap.style.backgroundColor = item.bg;
+        }
+
+        const img = document.createElement('img');
+        img.src = item.src;
+        img.alt = item.caption;
+        if (item.contain) {
+          img.className = 'object-fit-contain';
+        }
+
+        const pill = document.createElement('span');
+        pill.className = 'project-category-pill';
+        pill.textContent = item.label;
+
+        thumbWrap.appendChild(img);
+        thumbWrap.appendChild(pill);
+
+        const caption = document.createElement('div');
+        caption.className = 'p-3 font-mono-code small';
+        caption.style.color = 'var(--text-secondary)';
+        caption.textContent = item.caption;
+
+        card.appendChild(thumbWrap);
+        card.appendChild(caption);
+        col.appendChild(card);
+        csGalleryGrid.appendChild(col);
+      });
+      csGallerySection.classList.remove('d-none');
+    }
   }
 
   /* ------------------------------------------------------------------------
