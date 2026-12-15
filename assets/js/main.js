@@ -262,14 +262,14 @@
         tools: 'Adobe Illustrator, Adobe Photoshop • Primary Brand Mark, Bottle Etching Lockups, Burgundy & Emerald Colorways.'
       },
       posters: {
-        category: 'ADVERTISING POSTERS / PRINT',
-        title: 'Editorial Campaign Poster Series',
-        subtitle: 'High-impact advertising posters pairing oversized display typography with dramatic commercial visual storytelling.',
-        badge: 'Concept / Showcase Placeholder',
-        image: 'assets/images/studio-showcase.jpg',
-        brief: 'Create poster key visuals engineered to capture immediate attention across print outdoor placements and digital campaign banners.',
-        direction: 'Bold typographic hierarchy, structured asymmetric grids, and atmospheric colour grading tailored to campaign mood.',
-        tools: 'Adobe Photoshop, Adobe Illustrator, Adobe InDesign • Print-Ready CMYK Layouts, Digital Campaign Ratios.'
+        category: 'ADVERTISING POSTERS / KEY VISUALS',
+        title: 'WARMTH — Advertising & Campaign Visuals',
+        subtitle: 'Commercial fragrance advertising key visuals pairing dramatic studio lighting with luxury bottle presentation.',
+        badge: 'Featured Advertising Campaign',
+        image: 'assets/images/warmth-bottle-blue.jpg',
+        brief: 'Create high-impact advertising visuals engineered to capture immediate attention across print placements, retail displays, and digital campaigns.',
+        direction: 'High-contrast spotlighting, deep midnight & crimson palettes, and centered bottle hero composition highlighting the WARMTH butterfly mark.',
+        tools: 'Adobe Photoshop, Adobe Illustrator • Key Visual Compositing, Print & Digital Campaign Ratios.'
       },
       social: {
         category: 'SOCIAL MEDIA CREATIVES / DIGITAL',
