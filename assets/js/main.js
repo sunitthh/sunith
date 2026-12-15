@@ -253,13 +253,13 @@
     const caseStudies = {
       logo: {
         category: 'LOGO DESIGN / BRAND MARKS',
-        title: 'Monogram & Identity Mark System',
-        subtitle: 'Precision-constructed geometric wordmarks, scalable monograms, and clearspace grids designed for modern brands.',
-        badge: 'Concept / Showcase Placeholder',
-        image: 'assets/images/studio-showcase.jpg',
-        brief: 'Develop distinctive, memorable primary marks and responsive secondary monograms that remain legible from social avatars to large-format print.',
-        direction: 'Constructed on modular geometric grids in Adobe Illustrator, balancing clean negative space with bold editorial contrast.',
-        tools: 'Adobe Illustrator, Adobe InDesign • Vector Brand Guidelines, Dark & Light Lockups, Favicon & Social Marks.'
+        title: 'WARMTH — Butterfly Emblem & Wordmark',
+        subtitle: 'Custom symmetrical butterfly-W emblem and sculpted wordmark crafted for luxury fragrance branding.',
+        badge: 'Featured Logo Design',
+        image: 'assets/images/warmth-logo.jpg',
+        brief: 'Design a distinctive, memorable fragrance emblem combining organic butterfly elegance with a subtle integrated W form that scales cleanly from glass bottles to campaign posters.',
+        direction: 'Delicate fine-line upper wing contours balanced against solid warm-cream lower silhouettes and custom flared serif lettering.',
+        tools: 'Adobe Illustrator, Adobe Photoshop • Primary Brand Mark, Bottle Etching Lockups, Burgundy & Emerald Colorways.'
       },
       posters: {
         category: 'ADVERTISING POSTERS / PRINT',
